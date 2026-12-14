@@ -1,16 +1,16 @@
-## Hi there 👋
+## Nikola Karolína Křivancová
 
-<!--
-**nk-krivancova/nk-krivancova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Manažerka | Konzultantka | Kyberfilozofka | Technokratka**
 
-Here are some ideas to get you started:
+Provozní a projektové řízení ve stavebnictví. Přes 20 let praxe od ekonomiky staveb a finančního controllingu velkých infrastrukturních projektů po vedení projektového oddělení.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Zaměření
+
+- řízení projektů a metodika PMO
+- kapacitní plánování a projektový flow
+- KPI reporting, controlling a analýza rizik
+- change management a automatizace procesů (Microsoft 365, Power Automate)
+
+### Kontakt
+
+nk@krivancova.cz · Praha
